@@ -1,5 +1,7 @@
 # Carte IHM CDF 1
 
+*2025-11-24 - 2025-12-18*
+
 ESP32-S3-WROOM-1 HM interface card
 
 ## IC List
@@ -9,6 +11,14 @@ ESP32-S3-WROOM-1 HM interface card
 - SSD1315 (128x64 OLED display)
 - 3x WS2812B (RGB status leds)
 - 74HC14 (HEX Schmitt trigger)
+
+## Related repositories
+
+- [Valrobotik/ihm-fw-2026](https://github.com/Valrobotik/ihm-fw-2026) (firmware for this board)
+- [Galacs/valrob-carte-actionneurs-cdf-1](https://github.com/Galacs/valrob-carte-actionneurs-cdf-1) (related 2026 CDF board)
+- [Galacs/valrob-carte-alim-cdf-1](https://github.com/Galacs/valrob-carte-alim-cdf-1) (related 2026 CDF board)
+- [Galacs/valrob-carte-moteur-cdf-1](https://github.com/Galacs/valrob-carte-moteur-cdf-1) (related 2026 CDF board)
+- [Galacs/valrob-pami-cdf-1](https://github.com/Galacs/valrob-pami-cdf-1) (related 2026 CDF board)
 
 ## Top preview
 
